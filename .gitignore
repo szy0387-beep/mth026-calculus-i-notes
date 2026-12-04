@@ -1,0 +1,17 @@
+# 课程组版权材料：课件、作业、答案、教材等，不发布
+/LM_Core_materials/
+/*.pdf
+/*.pptx
+/mth026微积分练习室.html
+
+# 含姓名 / 学号的作业提交
+/Zhanyu*
+
+# 体积较大的高清版（仓库只保留轻量版）
+/Notes/*_高清版.html
+
+# 工具与系统文件
+/.claude/
+Thumbs.db
+desktop.ini
+.DS_Store
