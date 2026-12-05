@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>刷题 · MTH026 Field Notes</title>
+<link rel="stylesheet" href="assets/style.css?v=3">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">∫</span>
+      <span class="brand-text"><b>MTH026 Field Notes</b><small>Calculus I · Final</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" aria-label="主菜单">
+      <a href="index.html">首页</a>
+      <a href="learn.html">知识点</a>
+      <a href="practice.html">刷题</a>
+      <a href="exam.html">模拟考试</a>
+      <a href="formulas.html">公式表</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap practice-wrap">
+  <div id="setup">
+    <section class="setup">
+      <div class="eyebrow">Practice · question bank</div>
+      <h2>选题训练</h2>
+      <p class="muted" style="margin-top:6px">118 道自编选择题，覆盖 Ch3–7 的期末范围。答错自动进入错题本。</p>
+
+      <div class="filter-block">
+        <h4>章节</h4>
+        <div class="chips" id="chapter-chips"></div>
+      </div>
+
+      <div class="filter-block">
+        <h4>知识点</h4>
+        <div class="chips" id="topic-chips"></div>
+      </div>
+
+      <div class="filter-block">
+        <h4>模式</h4>
+        <div class="mode-grid" id="mode-grid">
+          <button class="mode sel" type="button" data-mode="10"><b>10 题</b><small>热身 · 约 8 分钟</small></button>
+          <button class="mode" type="button" data-mode="20"><b>20 题</b><small>半套选择 · 约 15 分钟</small></button>
+          <button class="mode" type="button" data-mode="30"><b>30 题</b><small>耐力训练 · 约 25 分钟</small></button>
+          <button class="mode" type="button" data-mode="wrong"><b>错题本</b><small>上次做错的题</small></button>
+          <button class="mode" type="button" data-mode="bookmark"><b>收藏</b><small>手动标记的题</small></button>
+        </div>
+      </div>
+
+      <div class="setup-foot">
+        <span class="count" id="pool-count">共 118 题</span>
+        <button class="btn btn-primary" type="button" id="start">开始 →</button>
+      </div>
+    </section>
+  </div>
+
+  <div id="runner" class="hide">
+    <div class="progress-line">
+      <div class="bar"><i id="run-bar" style="width:0%"></i></div>
+      <span class="mono" id="run-count">1 / 10</span>
+    </div>
+    <div id="q-slot"></div>
+  </div>
+
+  <div id="summary" class="hide"></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div><b>MTH026 Field Notes</b><small>Calculus I · 期末复习 · 2026-12-14</small></div>
+    <div class="footer-note"><small>答错不扣分，但会留下记录。错题本按“最近一次是否答错”筛选。</small></div>
+  </div>
+</footer>
+
+<script src="data/knowledge.js?v=2"></script>
+<script src="data/q_ch3.js?v=2"></script>
+<script src="data/q_ch4.js?v=2"></script>
+<script src="data/q_ch5.js?v=2"></script>
+<script src="data/q_ch7.js?v=2"></script>
+<script src="assets/app.js"></script>
+<script src="assets/practice.js?v=4"></script>
+</body>
+</html>

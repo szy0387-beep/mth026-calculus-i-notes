@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公式表 · MTH026 Field Notes</title>
+<link rel="stylesheet" href="assets/style.css?v=3">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">∫</span>
+      <span class="brand-text"><b>MTH026 Field Notes</b><small>Calculus I · Final</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" aria-label="主菜单">
+      <a href="index.html">首页</a>
+      <a href="learn.html">知识点</a>
+      <a href="practice.html">刷题</a>
+      <a href="exam.html">模拟考试</a>
+      <a href="formulas.html">公式表</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <div class="eyebrow">Cheat sheet · Ch1–5 · §7.1–7.2</div>
+    <h1>公式表：考前最后 30 分钟</h1>
+    <p>按章分组，只收考试范围。先默写下面 12 条，再按章补细节；浏览器打印即可得到 A4 版。</p>
+    <div class="formula-toolbar">
+      <button class="btn btn-primary" type="button" onclick="window.print()">打印 / 存成 PDF</button>
+      <a class="btn" href="practice.html">去刷题</a>
+      <a class="btn btn-ghost" href="learn.html">回知识点</a>
+    </div>
+  </div>
+
+  <section class="formula-card" style="border-color:var(--accent);margin-top:28px">
+    <h3>进考场前必须能默写的 12 条</h3>
+    <div class="en">Core identities · no calculator</div>
+    <div class="f-row"><div class="lbl">三角极限</div><div class="val"><span class="math">lim<sub>x→0</sub> sin x/x = 1</span>，<span class="math">lim<sub>x→0</sub> (1−cos x)/x² = 1/2</span></div></div>
+    <div class="f-row"><div class="lbl">e 极限</div><div class="val"><span class="math">lim<sub>x→0</sub>(1+x)<sup>1/x</sup> = e</span></div></div>
+    <div class="f-row"><div class="lbl">等价无穷小</div><div class="val"><span class="math">ln(1+x)~x</span>，<span class="math">e<sup>x</sup>−1~x</span>，<span class="math">1−cos x~x²/2</span></div></div>
+    <div class="f-row"><div class="lbl">链式法则</div><div class="val"><span class="math">(f(g(x)))′ = f′(g(x))·g′(x)</span></div></div>
+    <div class="f-row"><div class="lbl">反三角导数</div><div class="val"><span class="math">(arcsin x)′=1/√(1−x²)</span>，<span class="math">(arctan x)′=1/(1+x²)</span></div></div>
+    <div class="f-row"><div class="lbl">切线</div><div class="val"><span class="math">y − f(a) = f′(a)(x−a)</span></div></div>
+    <div class="f-row"><div class="lbl">MVT</div><div class="val"><span class="math">f′(c) = (f(b)−f(a))/(b−a)</span></div></div>
+    <div class="f-row"><div class="lbl">洛必达</div><div class="val"><span class="math">lim f/g = lim f′/g′</span>（0/0 或 ∞/∞）</div></div>
+    <div class="f-row"><div class="lbl">FTC 1</div><div class="val"><span class="math">d/dx ∫<sub>a</sub><sup>x</sup> f(t)dt = f(x)</span></div></div>
+    <div class="f-row"><div class="lbl">FTC 2</div><div class="val"><span class="math">∫<sub>a</sub><sup>b</sup> f(x)dx = F(b)−F(a)</span></div></div>
+    <div class="f-row"><div class="lbl">换元</div><div class="val"><span class="math">∫<sub>a</sub><sup>b</sup> f(g(x))g′(x)dx = ∫<sub>g(a)</sub><sup>g(b)</sup> f(u)du</span></div></div>
+    <div class="f-row"><div class="lbl">分部</div><div class="val"><span class="math">∫ u dv = uv − ∫ v du</span></div></div>
+  </section>
+
+  <div id="sheets"></div>
+
+  <section class="formula-card" style="margin-top:34px">
+    <h3>三个最容易混的点</h3>
+    <div class="en">Last-minute traps</div>
+    <div class="f-row"><div class="lbl">反三角值域</div><div class="val"><span class="math">arcsin</span> 值域 <span class="math">[−π/2,π/2]</span>，<span class="math">arccos</span> 值域 <span class="math">[0,π]</span>。先化到主值，再谈相等。</div></div>
+    <div class="f-row"><div class="lbl">不定 vs 定积分</div><div class="val">不定积分结果带 <span class="math">+C</span>；定积分是一个数。换元后上下限必须一起换。</div></div>
+    <div class="f-row"><div class="lbl">绝对最值</div><div class="val">闭区间上比较“内部临界点 + 两个端点”，不能只看 <span class="math">f′=0</span>。</div></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div><b>MTH026 Field Notes</b><small>Calculus I · 期末复习 · 2026-12-14</small></div>
+    <div class="footer-note"><small>个人复习资料，不替代课程官方材料。公式范围按课程 Final Review 通知整理。</small></div>
+  </div>
+</footer>
+
+<script src="data/knowledge.js?v=2"></script>
+<script src="assets/formulas.js"></script>
+</body>
+</html>

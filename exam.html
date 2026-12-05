@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>模拟考试 · MTH026 Field Notes</title>
+<link rel="stylesheet" href="assets/style.css?v=3">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">∫</span>
+      <span class="brand-text"><b>MTH026 Field Notes</b><small>Calculus I · Final</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" aria-label="主菜单">
+      <a href="index.html">首页</a>
+      <a href="learn.html">知识点</a>
+      <a href="practice.html">刷题</a>
+      <a href="exam.html">模拟考试</a>
+      <a href="formulas.html">公式表</a>
+    </nav>
+  </div>
+</header>
+
+<main id="exam-setup" class="wrap">
+  <div class="page-head">
+    <div class="eyebrow">Mock exam · 自编模拟卷</div>
+    <h1>120 分钟，按真实考试走一遍</h1>
+    <p>自编模拟卷：按期末结构 20 道选择（每题 3 分）+ Q21–Q23（14 + 14 + 12 分）。闭卷、无计算器、英文作答、A3 答题纸。交卷后客观题自动判分，大题按评分点自评。</p>
+  </div>
+
+  <section class="setup" style="margin-top:26px">
+    <div class="filter-block" style="margin-top:0">
+      <h4>考试规则</h4>
+      <ol class="steps" style="margin-top:8px">
+        <li>计时 120 分钟，时间到自动交卷；中途刷新会保留进度和剩余时间。</li>
+        <li>选择题点击选项即可，可随时修改；大题在文本框里写关键步骤即可，不必写完整英文文章。</li>
+        <li>交卷后先看选择题逐题解析，再对照大题范文和评分点自评。</li>
+        <li>建议先拿满 60 分选择，再攻大题；Q21–Q23 的最后一问通常是区分点。</li>
+      </ol>
+    </div>
+    <div class="exam-strip" style="margin-top:22px">
+      <div><b>20 × 3</b><small>Part A · MCQ</small></div>
+      <div><b>3</b><small>Part B · long</small></div>
+      <div><b>40</b><small>long marks</small></div>
+      <div><b>120</b><small>minutes</small></div>
+    </div>
+    <div class="setup-foot" style="margin-top:24px">
+      <span class="count">准备好再开始；开始后计时不会暂停。</span>
+      <button class="btn btn-primary" type="button" id="exam-start">开始考试 →</button>
+    </div>
+  </section>
+</main>
+
+<div id="exam-run" class="hide">
+  <div class="exam-bar">
+    <div class="exam-bar-in">
+      <div class="exam-bar-title">
+        <b>MTH026 模拟考试</b>
+        <span class="mono small">23 题 · 100 分</span>
+      </div>
+      <div class="timer" id="timer">120:00</div>
+      <button class="btn btn-sm btn-accent" type="button" id="submit-top">交卷</button>
+    </div>
+  </div>
+
+  <div class="wrap exam-layout">
+    <div id="exam-questions"></div>
+    <aside class="palette">
+      <div class="mono small muted" style="margin-bottom:8px">答题卡</div>
+      <div class="palette-grid" id="palette-grid"></div>
+      <div class="palette-legend small muted">
+        <span><i class="dot done"></i>已作答</span>
+        <span><i class="dot"></i>未作答</span>
+      </div>
+      <button class="btn btn-accent btn-wide" type="button" id="submit-side" style="margin-top:16px">交卷</button>
+      <a class="btn btn-ghost btn-wide btn-sm" href="index.html" style="margin-top:8px">放弃并退出</a>
+    </aside>
+  </div>
+</div>
+
+<main id="exam-result" class="hide"></main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div><b>MTH026 Field Notes</b><small>Calculus I · 期末复习 · 2026-12-14</small></div>
+    <div class="footer-note"><small>模拟卷为个人原创编写，按期末题型结构设计，不包含课程官方试题；解析与范文仅供自测。</small></div>
+  </div>
+</footer>
+
+<script src="data/exam.js?v=2"></script>
+<script src="data/knowledge.js?v=2"></script>
+<script src="assets/app.js"></script>
+<script src="assets/exam.js"></script>
+</body>
+</html>
